@@ -1,0 +1,1 @@
+ #pythonda takrorlash darslari
